@@ -39,7 +39,7 @@ export default function HajirFlowShowcase({ flagshipName }) {
       <motion.div
         initial={{ opacity: 0, y: 18 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.2 }}
+        viewport={{ once: false, amount: 0.15 }}
         transition={{ duration: 0.45 }}
         className="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end"
       >
@@ -66,7 +66,7 @@ export default function HajirFlowShowcase({ flagshipName }) {
       <motion.article
         initial={{ opacity: 0, y: 22 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.15 }}
+        viewport={{ once: false, amount: 0.08 }}
         transition={{ duration: 0.5 }}
         className="relative overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--surface)]"
       >

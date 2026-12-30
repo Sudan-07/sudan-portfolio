@@ -154,7 +154,7 @@ export default function Contact({ onToast }) {
       <motion.div
         initial={{ opacity: 0, y: 18 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.2 }}
+        viewport={{ once: false, amount: 0.1 }}
         transition={{ duration: 0.45 }}
         className="grid gap-8 rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-10 lg:grid-cols-12"
       >

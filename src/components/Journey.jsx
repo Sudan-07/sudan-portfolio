@@ -7,7 +7,7 @@ export default function Journey() {
       <motion.div
         initial={{ opacity: 0, y: 18 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.2 }}
+        viewport={{ once: false, amount: 0.15 }}
         transition={{ duration: 0.45 }}
         className="mb-10"
       >
@@ -25,7 +25,7 @@ export default function Journey() {
             key={item.title}
             initial={{ opacity: 0, x: -12 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, amount: 0.3 }}
+            viewport={{ once: false, amount: 0.15 }}
             transition={{ duration: 0.4, delay: idx * 0.06 }}
             className="relative rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6"
           >
