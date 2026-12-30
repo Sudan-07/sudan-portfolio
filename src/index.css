@@ -181,3 +181,16 @@ body {
   border-color: rgba(59, 130, 246, 0.8);
   background: rgba(59, 130, 246, 0.16);
 }
+
+/* Keep browser autofill matching dark/light theme seamlessly */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px var(--bg) inset !important;
+  -webkit-text-fill-color: var(--text) !important;
+  caret-color: var(--text);
+  transition: background-color 9999s ease-in-out 0s;
+}

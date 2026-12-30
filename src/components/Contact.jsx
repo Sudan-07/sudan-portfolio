@@ -101,7 +101,7 @@ export default function Contact({ onToast }) {
     if (!PROFILE.web3formsKey) {
       setStatus('error');
       setFeedback(
-        'Direct email sending is not configured yet. Add your free VITE_WEB3FORMS_KEY in .env and restart the dev server.'
+        `Contact form is temporarily unavailable. Please email me directly at ${PROFILE.email}.`
       );
       return;
     }
